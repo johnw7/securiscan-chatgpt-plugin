@@ -31,3 +31,11 @@ Le dossier `linkedin_agent/` reprend des éléments du plugin :
 
 L'Issue contient l'accroche choisie, le post, les tournures suspectes éventuelles et le
 **premier commentaire** (la source), car LinkedIn réduit la portée des posts avec lien dans le texte.
+
+## Agent de prospection (`prospect_agent.py`)
+Chaque jour ouvré, une Issue « Prospection LinkedIn » contient : 3 recherches à lancer,
+5 notes de connexion, les relances pour vos prospects (`prospects.md`) et 3 idées de commentaires.
+- `cibles.md` : vos clients cibles et votre offre. **Corrigez-le.**
+- `prospects.md` : mettez à jour les statuts, l'agent rédige la relance adaptée.
+- Pas d'envoi automatique : automatiser LinkedIn viole ses conditions et risque la restriction du compte.
+- Test : `DRY_RUN=1 python3 noamis-daily/prospect_agent.py`
