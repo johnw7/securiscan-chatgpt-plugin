@@ -24,7 +24,7 @@ export const NAV: NavGroup[] = [
     title: "Pilotage",
     items: [
       { label: "Tableau de bord", href: "/", icon: Gauge, staffOnly: true },
-      { label: "Assistant IA NOAMIS", href: "/assistant", icon: Bot, phase: 2, staffOnly: true, summary: "Assistant conversationnel NOAMIS CORE : analyse de dossiers, questions de qualification, scénarios, budgets — sur les dossiers autorisés uniquement, avec validation avant toute action sensible." },
+      { label: "Assistant IA NOAMIS", href: "/assistant", icon: Bot, staffOnly: true },
     ],
   },
   {
@@ -34,15 +34,15 @@ export const NAV: NavGroup[] = [
       { label: "Clients", href: "/clients", icon: Users, staffOnly: true },
       { label: "Missions", href: "/missions", icon: FolderKanban },
       { label: "Univers métiers", href: "/univers", icon: Layers, staffOnly: true },
-      { label: "Qualification intelligente", href: "/qualification", icon: Sparkles, phase: 2, staffOnly: true, summary: "Agent NOAMIS CONCIERGE : fiche de qualification structurée, moteur de recommandation commerciale (offres et formules) et questionnaires dynamiques." },
+      { label: "Qualification intelligente", href: "/qualification", icon: Sparkles, staffOnly: true },
     ],
   },
   {
     title: "Études",
     items: [
-      { label: "Audits et diagnostics", href: "/audits", icon: ClipboardCheck, phase: 2, staffOnly: true, summary: "Agent NOAMIS AUDITOR : checklists, grilles d’observation, fiches de visite, synthèses d’audit." },
-      { label: "Analyse des risques", href: "/risques", icon: ShieldAlert, phase: 2, staffOnly: true, summary: "Matrice configurable probabilité × impact (1–5), « non évalué » si l’information manque, validation du consultant." },
-      { label: "Conception de sûreté", href: "/conception", icon: Compass, phase: 2, staffOnly: true, summary: "Agent NOAMIS ARCHITECT : scénarios Essentiel / Renforcé / Complet à partir de conclusions validées." },
+      { label: "Audits et diagnostics", href: "/audits", icon: ClipboardCheck, staffOnly: true },
+      { label: "Analyse des risques", href: "/risques", icon: ShieldAlert, staffOnly: true },
+      { label: "Conception de sûreté", href: "/conception", icon: Compass, staffOnly: true },
     ],
   },
   {
@@ -88,7 +88,7 @@ export const NAV: NavGroup[] = [
     title: "Administration",
     items: [
       { label: "Administration", href: "/administration", icon: UserCog, adminOnly: true },
-      { label: "Paramètres IA", href: "/parametres-ia", icon: Settings2, phase: 2, adminOnly: true, summary: "Fournisseurs approuvés, limites mensuelles, alertes budgétaires, confirmation des générations coûteuses." },
+      { label: "Paramètres IA", href: "/parametres-ia", icon: Settings2, adminOnly: true },
       { label: "Journal d’activité", href: "/journal", icon: ScanSearch, adminOnly: true },
     ],
   },

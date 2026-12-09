@@ -27,5 +27,10 @@ Domaine pur (`src/lib`) : permissions, schémas Zod, calcul du tableau de bord �
 | 11 | Tests SQL sur PGlite (PostgreSQL WASM) avec un shim des schémas `auth`/`storage` | Valider réellement RLS et triggers sans instance Supabase. `pgvector` n'y est pas disponible : neutralisé uniquement dans le harnais. |
 | 12 | Kanban sans glisser-déposer : changement d'étape via une liste, arbitré par le serveur | Simplicité et accessibilité ; le glisser-déposer pourra s'ajouter sans changer la logique d'autorisation. |
 
+| 13 | Domaine métier pur dans `src/lib` (risque, questionnaires, recommandation, garde-fous et coûts IA) | Testable sans I/O ; règles lisibles et auditables, sans IA pour les décisions déterministes (recommandation, score). |
+| 14 | IA : `TextProvider` (Anthropic, OpenAI) avec `fetch` injectable ; orchestration unique `runAgent` (interdiction → autorisation de transfert → fournisseur approuvé → budget → appel → journal) | Un seul chemin d'exécution, donc un seul endroit où appliquer les garde-fous. Aucun tarif ni modèle OpenAI codé en dur. |
+| 15 | Claude moteur principal si configuré et approuvé, sinon OpenAI, sinon fonctionnalité indisponible | Exigence du cahier des charges ; pas de repli silencieux vers un fournisseur non approuvé. |
+| 16 | NOAMIS CORE route les demandes par motifs ; les cibles inexistantes répondent « phase N » | Pas de réponse inventée pour un module non livré. |
+
 ## À venir (voir ROADMAP.md)
-Couche d'abstraction des fournisseurs IA (Anthropic, OpenAI, images, vidéo, voix) ; file de tâches asynchrones ; génération documentaire ; RAG pgvector.
+Images, vidéo, voix ; file de tâches asynchrones ; génération documentaire ; RAG pgvector.

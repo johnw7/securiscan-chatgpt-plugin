@@ -78,7 +78,11 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
                   <Badge>Disponible en {k.availableFrom}</Badge>
                 </div>
               ) : (
-                <div className="mt-2 font-display text-3xl font-semibold tabular-nums text-fg" data-testid={`kpi-${k.key}`}>{k.value}</div>
+                <div className="mt-2">
+                  <div className="font-display text-3xl font-semibold tabular-nums text-fg" data-testid={`kpi-${k.key}`}>{k.value}</div>
+                  {k.display && <div className="mt-1 text-xs text-muted">{k.display}</div>}
+                  {k.hint && <div className="text-xs text-muted">{k.hint}</div>}
+                </div>
               )}
             </CardContent>
           </Card>

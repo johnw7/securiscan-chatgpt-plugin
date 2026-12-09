@@ -1,7 +1,7 @@
 // DONNÉES ENTIÈREMENT FICTIVES — mode démonstration uniquement.
 // Numéros dans les plages réservées à la fiction (01 99 00 xx xx), e-mails en `.example`.
 import type { Actor, Role } from "@/lib/permissions";
-import type { Client, Mission } from "./repo/types";
+import type { Client, Mission, Risk } from "./repo/types";
 
 export const DEMO_ORG_ID = "00000000-0000-4000-8000-0000000000a1";
 export const OTHER_ORG_ID = "00000000-0000-4000-8000-0000000000a2";
@@ -68,5 +68,14 @@ export function seedMissions(): Mission[] {
       id: id(0xdf), orgId: OTHER_ORG_ID, reference: "NOA-2026-001", clientId: CLIENT_IDS.other, clientele: "business",
       title: "Mission d'un autre cabinet (fictive)", status: "audit", confidentiality: "standard", createdAt: iso(10), updatedAt: iso(9),
     },
+  ];
+}
+
+/** Exemples FICTIFS de risques, dont un volontairement « non évalué » (information insuffisante). */
+export function seedRisks(): Risk[] {
+  const base = { orgId: DEMO_ORG_ID, missionId: id(0xd1), createdAt: iso(20) };
+  return [
+    { ...base, id: id(0xe1), description: "Accès non maîtrisé au quai de chargement en horaires décalés", source: "Visite du site (exemple fictif)", justification: "Exemple fictif : portail ouvert pendant les rotations déclarées par le client.", probability: 3, impact: 4, confidence: "medium", existingMeasures: "Surveillance visuelle par le personnel (déclaré)", proposedMeasures: "À étudier : contrôle des accès du quai" },
+    { ...base, id: id(0xe2), description: "Protection des locaux techniques", source: "Entretien (exemple fictif)", probability: undefined, impact: undefined },
   ];
 }

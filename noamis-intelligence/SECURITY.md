@@ -20,10 +20,21 @@ Les informations traitées sont potentiellement très sensibles (dispositifs de 
 | Clés API exposées | Aucune clé en `NEXT_PUBLIC_*` hors Supabase anon ; `server-only` ; `/api/health` ne renvoie que des booléens | e2e |
 | Mode démo en production | `demoEnabled()` faux en production sans `NOAMIS_DEMO_MODE=true` | `src/server/env.ts` |
 
-## Injection de prompts (phases 2+)
-Principes retenus, **non encore implémentés** (aucune IA en Phase 1) : les documents importés sont des *données* jamais des instructions ; séparation stricte système/données ; aucun appel d'outil sensible sans validation humaine ; liste de fournisseurs approuvés et autorisation explicite de tout transfert de données sensibles ; journalisation des exécutions IA (`ai_runs`).
+## Injection de prompts et transferts vers des fournisseurs IA (phase 2)
+| Contrôle | Mise en œuvre | Test |
+|---|---|---|
+| Documents = données non fiables | `wrapUntrusted` : bloc délimité, balises de fermeture neutralisées ; règle système explicite ; `detectInjection` signale les motifs usuels (indicatif, ne remplace pas l'isolation) | phase2-domain |
+| Aucun transfert implicite | `confirmTransfer` exigé à chaque demande ; fournisseur configuré **et** approuvé (`AI_APPROVED_PROVIDERS`) ; sinon refus avant tout appel réseau | phase2-services |
+| Missions EXECUTIVE/PRIVATE | Contexte limité à la clientèle et à l'étape (ni titre, ni réponses, ni texte libre) ; habilitation nominative requise | phase2-services |
+| Demandes interdites | `forbiddenReason` : contournement de dispositifs, plans de protection rapprochée, ciblage de personnes → refus journalisé sans appel externe | phase2-domain/services |
+| Validation humaine | Sortie IA marquée « Généré par IA — à vérifier », jamais enregistrée automatiquement ; scénarios validés uniquement par un validateur (trigger SQL) ; risque non évalué non validable | phase2-services, e2e |
+| Coûts | Limites mensuelles, confirmation au-delà d'un seuil de tokens, tarif jamais supposé | phase2-domain |
+| Clés | Lues côté serveur uniquement ; le corps des erreurs fournisseur n'est jamais relayé | phase2-domain |
+| Journalisation | Chaque exécution (y compris bloquée/échouée) écrite dans `ai_runs` via le client service, sans le contenu des prompts | — |
 
-## Limites connues (Phase 1)
+**Limites** : la détection d'injection est heuristique (contournable) ; un texte généré peut contenir des erreurs ou des affirmations non fondées malgré les consignes — la relecture du consultant reste le contrôle décisif. Les fournisseurs externes reçoivent le contexte autorisé : vérifier leurs conditions de conservation et de sous-traitance (RGPD) avant d'approuver un fournisseur.
+
+## Limites connues
 - **Authentification multifacteur** : colonne `mfa_required` prévue, non appliquée. À implémenter (TOTP Supabase) en phase 7.
 - Le limiteur de tentatives est **en mémoire** : insuffisant en serverless multi-instances (prévoir Redis/Upstash).
 - Le middleware ne vérifie que la présence d'une session ; l'autorisation fine est dans les services/RLS.

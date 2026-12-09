@@ -140,3 +140,62 @@ test("en-têtes de sécurité et santé sans fuite de configuration", async ({ r
   const body = await res.json();
   expect(Object.keys(body).sort()).toEqual(["demo", "status", "supabase"]);
 });
+
+test.describe("phase 2 — intelligence métier", () => {
+  test("qualification : questions conditionnelles, enregistrement et recommandation", async ({ page }) => {
+    await enter(page, "consultant");
+    await page.goto("/qualification");
+    await page.getByTestId("mission-picker").getByRole("link").first().click();
+    await expect(page.getByTestId("recommendation")).toBeVisible();
+    await page.getByRole("button", { name: "Enregistrer la qualification" }).click();
+    await expect(page.getByRole("alert").first()).toBeVisible(); // champs obligatoires signalés par le serveur
+  });
+
+  test("risques : un risque non évalué est affiché « Non évalué » et ne se valide pas", async ({ page }) => {
+    await enter(page, "consultant");
+    await page.goto("/risques");
+    await page.getByTestId("mission-picker").getByRole("link").first().click();
+    await expect(page.getByTestId("matrix")).toBeVisible();
+    await page.fill("#d-n", "Risque d’intrusion nocturne à documenter");
+    await page.getByRole("button", { name: "Ajouter le risque" }).click();
+    const risk = page.getByTestId("risk").filter({ hasText: "intrusion nocturne" });
+    await expect(risk).toBeVisible();
+    await expect(risk.locator("span", { hasText: /^Non évalué$/ })).toBeVisible();
+    await risk.getByRole("button", { name: "Valider (consultant)" }).click();
+    await expect(risk.getByRole("alert")).toContainText("non évalué");
+  });
+
+  test("conception : un consultant ne peut pas valider un scénario", async ({ page }) => {
+    await enter(page, "consultant");
+    await page.goto("/conception");
+    await page.getByTestId("mission-picker").getByRole("link").first().click();
+    const essential = page.getByTestId("scenario-essential");
+    await essential.getByLabel("Objectifs").fill("Maîtriser les accès au site");
+    await essential.getByRole("button", { name: /Enregistrer/ }).click();
+    await expect(essential.getByText("Validation réservée")).toBeVisible();
+  });
+
+  test("assistant : indisponibilité de l'IA clairement indiquée, recommandation sans IA", async ({ page }) => {
+    await enter(page, "consultant");
+    await page.goto("/assistant");
+    await expect(page.getByText("Aucun fournisseur d’IA configuré et approuvé")).toBeVisible();
+    await page.fill("#message", "Prépare un Dossier de Sûreté");
+    await page.getByRole("button", { name: "Envoyer à NOAMIS CORE" }).click();
+    await expect(page.getByTestId("core-reply")).toContainText("phase 3");
+  });
+
+  test("paramètres IA : réservés aux administrateurs", async ({ page }) => {
+    await enter(page, "consultant");
+    const res = await page.goto("/parametres-ia");
+    expect(res?.status()).toBe(404);
+    await page.goto("/connexion");
+  });
+
+  test("un client n'accède à aucun module d'étude", async ({ page }) => {
+    await enter(page, "client");
+    for (const path of ["/qualification", "/risques", "/audits", "/conception", "/assistant"]) {
+      const res = await page.goto(path);
+      expect([404, 403]).toContain(res?.status());
+    }
+  });
+});

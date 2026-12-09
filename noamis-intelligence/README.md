@@ -27,6 +27,9 @@ Hors production et tant que Supabase n'est pas configuré, la page de connexion 
 
 ⚠️ Le code d'accès Supabase (`src/server/repo/supabase.ts`) n'a **pas encore été exécuté contre une instance réelle** ; le schéma et la RLS sont, eux, testés sur PostgreSQL.
 
+## Intelligence artificielle (optionnelle)
+Sans clé, l'application fonctionne : la qualification, la recommandation commerciale, les risques, les audits et les scénarios (saisie manuelle) n'utilisent pas l'IA, et l'assistant l'indique clairement. Pour activer la rédaction assistée : renseigner `ANTHROPIC_API_KEY` (et/ou `OPENAI_API_KEY` + `OPENAI_MODEL`), **puis approuver explicitement** le fournisseur via `AI_APPROVED_PROVIDERS`. Renseigner les tarifs (`AI_PRICE_*`) pour obtenir un coût estimé ; sans eux, le coût reste « non évalué ». Chaque transfert de données exige une case de confirmation.
+
 ## Qualité
 
 ```bash

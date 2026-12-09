@@ -10,6 +10,8 @@ export interface Kpi {
   label: string;
   /** null = fonctionnalité non encore disponible (jamais de chiffre inventé). */
   value: number | null;
+  /** Libellé prioritaire sur `value` (ex. « 12 345 tokens · coût non évalué »). */
+  display?: string;
   availableFrom?: string;
   hint?: string;
 }
@@ -30,6 +32,7 @@ export function computeDashboard(
   missions: Mission[],
   filters: DashboardFilters,
   now: Date = new Date(),
+  ai?: { runs: number; inputTokens: number; outputTokens: number; costCents: number | null },
 ): DashboardData {
   const since = filters.period === "all" ? null : now.getTime() - PERIOD_DAYS[filters.period] * 86_400_000;
   const inPeriod = (iso: string) => since === null || new Date(iso).getTime() >= since;
@@ -57,7 +60,7 @@ export function computeDashboard(
     { key: "deadlines", label: "Échéances (30 jours)", value: upcoming.length },
     { key: "proposals", label: "Propositions commerciales", value: inStatus(fm, "proposition_accompagnement") },
     { key: "revenue", label: "Chiffre d’affaires enregistré", value: null, availableFrom: "Phase 3" },
-    { key: "ai", label: "Coûts de consommation IA", value: null, availableFrom: "Phase 2" },
+    aiKpi(ai),
   ];
 
   return {
@@ -67,4 +70,12 @@ export function computeDashboard(
     upcoming: upcoming.slice(0, 6),
     totalMissions: fm.length,
   };
+}
+
+function aiKpi(ai?: { runs: number; inputTokens: number; outputTokens: number; costCents: number | null }): Kpi {
+  const label = "Consommation IA (mois)";
+  if (!ai) return { key: "ai", label, value: null, availableFrom: "données indisponibles" };
+  const tokens = ai.inputTokens + ai.outputTokens;
+  const cost = ai.costCents === null ? "coût non évalué (tarif non configuré)" : `${(ai.costCents / 100).toFixed(2).replace(".", ",")} €`;
+  return { key: "ai", label, value: ai.runs, display: `${ai.runs} exéc. · ${tokens.toLocaleString("fr-FR")} tokens`, hint: cost };
 }
