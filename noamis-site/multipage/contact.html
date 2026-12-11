@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nous contacter — NOAMIS</title>
+<meta name="description" content="Premier échange gratuit et confidentiel avec NOAMIS.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+ <div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="NOAMIS, accueil"><img src="images/logo.png" alt="" width="34" height="34"><span>NOAMIS</span></a>
+  <nav aria-label="Navigation principale"><ul><li><a href="expertises/index.html">Expertises</a><ul class="dd"><li><a href="expertises/audit-diagnostic.html">Audit et diagnostic</a></li><li><a href="expertises/conseil.html">Conseil en sécurité-sûreté</a></li><li><a href="expertises/preparation-projet.html">Préparation de projet</a></li><li><a href="expertises/dossier-surete.html">Dossier de Sûreté</a></li></ul></li><li><a href="profils/index.html">Pour qui</a><ul class="dd"><li><a href="profils/particuliers.html">Particuliers</a></li><li><a href="profils/commerces.html">Commerces</a></li><li><a href="profils/entreprises.html">Entreprises</a></li><li><a href="profils/dirigeants.html">Dirigeants</a></li><li><a href="profils/personnes-exposees.html">Personnes exposées</a></li></ul></li><li><a href="ressources.html">Ressources</a></li><li><a href="le-cabinet.html">Le cabinet</a></li></ul></nav>
+  <a class="btn hdrbtn" href="contact.html">Nous contacter</a>
+  <details class="mm"><summary>Menu</summary><div class="panel"><b>Expertises</b><a href="expertises/audit-diagnostic.html">Audit et diagnostic</a><a href="expertises/conseil.html">Conseil en sécurité-sûreté</a><a href="expertises/preparation-projet.html">Préparation de projet</a><a href="expertises/dossier-surete.html">Dossier de Sûreté</a><b>Pour qui</b><a href="profils/particuliers.html">Particuliers</a><a href="profils/commerces.html">Commerces</a><a href="profils/entreprises.html">Entreprises</a><a href="profils/dirigeants.html">Dirigeants</a><a href="profils/personnes-exposees.html">Personnes exposées</a><b>Ressources</b><a href="ressources.html">Ressources</a><b>Le cabinet</b><a href="le-cabinet.html">Le cabinet</a><a href="contact.html" style="border:0;color:var(--gold2);font-weight:600">Nous contacter</a></div></details>
+ </div>
+</header>
+<main>
+<section class="phero" style="background-image:linear-gradient(90deg,#0a0a0a 0%,rgba(10,10,10,.92) 46%,rgba(10,10,10,.5) 100%),url('images/contact.webp')">
+ <div class="wrap"><p class="crumbs"><a href="index.html">Accueil</a><span>/</span><span style="margin:0">Nous contacter</span></p><h1>Parlons de votre projet</h1><p class="lead">Un premier échange gratuit et confidentiel pour préciser votre besoin, identifier vos priorités et définir la suite.</p>
+ </div>
+</section>
+<section class="dark" style="border-top:0"><div class="wrap"><div class="contact">
+   <div class="side">
+    <img class="pic" src="images/contact.webp" alt="Poignée de main lors d’un rendez-vous professionnel" width="1000" height="667" loading="lazy" style="margin-bottom:28px">
+    <p>Un premier échange gratuit et confidentiel pour préciser votre besoin.</p>
+    <p><a class="btn" href="https://calendly.com/tarikbelatta/30min" rel="noopener">Réserver un créneau</a></p>
+    <p>Ou écrivez-nous : <a href="mailto:contact@noamis.fr">contact@noamis.fr</a></p>
+    <p class="note">Pour votre confidentialité, ne communiquez pas de détails sensibles sur vos dispositifs, vos plans ou vos vulnérabilités dans ce formulaire. Ils seront abordés lors d’un échange adapté.</p>
+   </div>
+   <form id="f" novalidate>
+    <label>Nom et prénom<input name="nom" autocomplete="name" required></label>
+    <div class="row">
+     <label>Votre profil<select name="profil" id="profil" required><option value="">Sélectionnez</option><option>Particuliers</option><option>Commerces</option><option>Entreprises</option><option>Dirigeants</option><option>Personnes exposées</option></select></label>
+     <label>Entreprise (facultatif)<input name="entreprise" autocomplete="organization"></label>
+    </div>
+    <div class="row">
+     <label>Adresse électronique<input type="email" name="email" autocomplete="email" required></label>
+     <label>Téléphone (facultatif)<input type="tel" name="tel" autocomplete="tel"></label>
+    </div>
+    <label>Nature générale du besoin<textarea name="besoin" placeholder="Présentez votre besoin en termes généraux."></textarea></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="check"><input type="checkbox" name="ok" required><span>J’accepte le traitement de mes informations pour répondre à ma demande. <a href="https://www.noamis.fr/politique-confidentialite" style="color:var(--gold2)">Politique de confidentialité</a></span></label>
+    <button class="btn solid" type="submit">Demander un entretien confidentiel</button>
+    <p class="note" id="msg" role="status">Votre messagerie s’ouvrira pour vous permettre de relire et d’envoyer la demande.</p>
+   </form>
+</div></div></section>
+<script>
+(function(){var p=new URLSearchParams(location.search).get('profil');if(p){var s=document.getElementById('profil');[].forEach.call(s.options,function(o){if(o.text===p)s.value=o.text;});}})();
+document.getElementById('f').addEventListener('submit',function(e){
+ e.preventDefault();
+ var f=e.target,d=new FormData(f),m=document.getElementById('msg');
+ if(d.get('website')) return;
+ if(!d.get('nom')||!d.get('profil')||!/^\S+@\S+\.\S+$/.test(d.get('email')||'')||!f.ok.checked){
+  m.textContent='Merci de renseigner votre nom, votre profil, une adresse valide et d’accepter le traitement de vos informations.';return;
+ }
+ var body=['Nom : '+d.get('nom'),'Profil : '+d.get('profil'),'Entreprise : '+(d.get('entreprise')||'-'),'E-mail : '+d.get('email'),'Téléphone : '+(d.get('tel')||'-'),'','Besoin :',d.get('besoin')||'-'].join('\n');
+ window.location.href='mailto:contact@noamis.fr?subject='+encodeURIComponent('Demande d’entretien – '+d.get('profil'))+'&body='+encodeURIComponent(body);
+ m.textContent='Si votre messagerie ne s’ouvre pas, écrivez à contact@noamis.fr.';
+});
+</script>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><a class="brand" href="index.html"><img src="images/logo.png" alt="" width="34" height="34"><span>NOAMIS</span></a><p class="serif" style="margin:0;color:var(--gold2)">La sécurité se conçoit avant de s’acheter.</p></div>
+   <div><h4>Expertises</h4><ul><li><a href="expertises/audit-diagnostic.html">Audit et diagnostic</a></li><li><a href="expertises/conseil.html">Conseil en sécurité-sûreté</a></li><li><a href="expertises/preparation-projet.html">Préparation de projet</a></li><li><a href="expertises/dossier-surete.html">Dossier de Sûreté</a></li></ul></div>
+   <div><h4>Pour qui</h4><ul><li><a href="profils/particuliers.html">Particuliers</a></li><li><a href="profils/commerces.html">Commerces</a></li><li><a href="profils/entreprises.html">Entreprises</a></li><li><a href="profils/dirigeants.html">Dirigeants</a></li><li><a href="profils/personnes-exposees.html">Personnes exposées</a></li></ul></div>
+   <div><h4>Cabinet</h4><ul><li><a href="le-cabinet.html">Le cabinet</a></li><li><a href="ressources.html">Ressources</a></li><li><a href="contact.html">Nous contacter</a></li><li><a href="mailto:contact@noamis.fr">contact@noamis.fr</a></li></ul></div>
+  </div>
+  <div class="legal"><span>NOAMIS Sûreté Conseil · Audit · Conseil · Accompagnement</span><span><a href="https://www.noamis.fr/mentions">Mentions légales</a> · <a href="https://www.noamis.fr/politique-confidentialite">Politique de confidentialité</a></span></div>
+ </div>
+</footer>
+<div class="sticky"><a class="btn solid" href="contact.html">Nous contacter</a></div>
+</body>
+</html>
