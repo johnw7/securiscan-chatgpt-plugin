@@ -30,7 +30,7 @@ nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px}
 nav a{text-decoration:none;color:#ffffff}
 nav a:hover{color:var(--gold2)}
 nav a:focus-visible{color:var(--gold2)}
-.hero{padding:112px 0 96px;border-bottom:1px solid var(--line)}
+.hero{padding:128px 0 112px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#0a0a0a 0%,rgba(10,10,10,.88) 45%,rgba(10,10,10,.35) 100%),url("images/hero.webp") center/cover no-repeat,#0a0a0a}
 .hero h1{font-size:clamp(34px,5.4vw,60px);max-width:16em}
 .hero .sig{font-size:clamp(20px,2.4vw,26px);color:var(--gold2);margin:22px 0 0}
 .hero p.lead{max-width:40em;color:#ffffff;margin:26px 0 38px;font-size:19px}
@@ -117,10 +117,17 @@ footer a:hover{color:var(--gold2)}
 .light .contact .side a.btn{color:#7a5a1e}.light .contact .side a.btn:hover{color:#fff}
 .light :focus-visible{outline-color:#a67f35}
 input::placeholder,textarea::placeholder{color:#ffffff;opacity:1}.light input::placeholder,.light textarea::placeholder{color:#0a0a0a;opacity:1}
+.card>.ph{height:auto;display:block;margin:-26px -22px 20px;width:calc(100% + 44px);max-width:none;aspect-ratio:3/2;object-fit:cover;border-bottom:1px solid var(--gold)}
+.banner{height:auto;display:block;width:100%;aspect-ratio:21/8;object-fit:cover;margin-top:44px;border:1px solid var(--gold)}
+.pic{height:auto;display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--gold)}
+.light .banner,.light .pic{border-color:#0a0a0a}
+.faqwrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:start;margin-top:48px}
+.faqwrap details:first-child{margin-top:0}
+.contact .side .pic{margin-bottom:28px}
 .sticky{display:none}
 @media (max-width:980px){
  .g5{grid-template-columns:repeat(2,1fr)}
- .g3,.split,.contact{grid-template-columns:1fr}
+ .g3,.split,.contact,.faqwrap{grid-template-columns:1fr}.banner{aspect-ratio:16/9}.hero{background:linear-gradient(180deg,rgba(10,10,10,.9),rgba(10,10,10,.8)),url("images/hero.webp") center/cover no-repeat,#0a0a0a}
  .steps{grid-template-columns:1fr 1fr}
  nav{display:none}
  section{padding:72px 0}
@@ -169,11 +176,11 @@ input::placeholder,textarea::placeholder{color:#ffffff;opacity:1}.light input::p
   <h2>Un accompagnement adapté à votre situation.</h2>
   <p class="intro">Le besoin d’un commerce n’est pas celui d’un dirigeant. Chaque profil a sa démarche, son niveau de confidentialité et ses livrables.</p>
   <div class="grid g5">
-   <article class="card"><h3>Particuliers</h3><p>Sécurité du domicile, de la famille et des biens.</p><div class="first">Pour commencer : diagnostic du domicile</div><a class="more" href="#contact" data-profil="Particuliers">Demander un échange →</a></article>
-   <article class="card"><h3>Commerces</h3><p>Prévention des vols, des intrusions et des agressions.</p><div class="first">Pour commencer : diagnostic et plan d’action</div><a class="more" href="#contact" data-profil="Commerces">Demander un échange →</a></article>
-   <article class="card"><h3>Entreprises</h3><p>Protection des sites, des collaborateurs et des actifs.</p><div class="first">Pour commencer : audit de site</div><a class="more" href="#contact" data-profil="Entreprises">Demander un échange →</a></article>
-   <article class="card"><h3>Dirigeants</h3><p>Protection dans les environnements professionnels et privés.</p><div class="first">Pour commencer : entretien confidentiel</div><a class="more" href="#contact" data-profil="Dirigeants">Demander un échange →</a></article>
-   <article class="card"><h3>Personnes exposées</h3><p>Confidentialité, exposition aux risques et sécurité personnelle.</p><div class="first">Pour commencer : qualification confidentielle</div><a class="more" href="#contact" data-profil="Personnes exposées">Demander un échange →</a></article>
+   <article class="card"><img class="ph" src="images/residence.webp" alt="Résidence contemporaine" loading="lazy" width="1000" height="667"><h3>Particuliers</h3><p>Sécurité du domicile, de la famille et des biens.</p><div class="first">Pour commencer : diagnostic du domicile</div><a class="more" href="#contact" data-profil="Particuliers">Demander un échange →</a></article>
+   <article class="card"><img class="ph" src="images/commerces.webp" alt="Sacs et accessoires exposés dans une boutique" loading="lazy" width="1000" height="667"><h3>Commerces</h3><p>Prévention des vols, des intrusions et des agressions.</p><div class="first">Pour commencer : diagnostic et plan d’action</div><a class="more" href="#contact" data-profil="Commerces">Demander un échange →</a></article>
+   <article class="card"><img class="ph" src="images/bureaux.webp" alt="Architecture de bureaux" loading="lazy" width="1000" height="667"><h3>Entreprises</h3><p>Protection des sites, des collaborateurs et des actifs.</p><div class="first">Pour commencer : audit de site</div><a class="more" href="#contact" data-profil="Entreprises">Demander un échange →</a></article>
+   <article class="card"><img class="ph" src="images/dirigeants.webp" alt="Trois personnes en tenue professionnelle marchent entre des immeubles de bureaux" loading="lazy" width="1000" height="667"><h3>Dirigeants</h3><p>Protection dans les environnements professionnels et privés.</p><div class="first">Pour commencer : entretien confidentiel</div><a class="more" href="#contact" data-profil="Dirigeants">Demander un échange →</a></article>
+   <article class="card"><img class="ph" src="images/vip.webp" alt="Homme en manteau sombre près d’un véhicule devant une tour vitrée" loading="lazy" width="1000" height="667"><h3>Personnes exposées</h3><p>Confidentialité, exposition aux risques et sécurité personnelle.</p><div class="first">Pour commencer : qualification confidentielle</div><a class="more" href="#contact" data-profil="Personnes exposées">Demander un échange →</a></article>
   </div>
  </div>
 </section>
@@ -184,11 +191,11 @@ input::placeholder,textarea::placeholder{color:#ffffff;opacity:1}.light input::p
   <h2>Des livrables concrets, remis avant toute consultation.</h2>
   <p class="intro">Selon le périmètre de la mission, vous recevez tout ou partie de ces documents, remis en toute confidentialité avec une restitution orale de nos conclusions.</p>
   <div class="grid g3">
-   <article class="card"><div class="num">01</div><h3>Audit et diagnostic</h3><p>Identifier vos risques, évaluer l’existant, définir vos priorités.</p>
+   <article class="card"><img class="ph" src="images/analyse.webp" alt="Analyse de documents professionnels" loading="lazy" width="1000" height="667"><div class="num">01</div><h3>Audit et diagnostic</h3><p>Identifier vos risques, évaluer l’existant, définir vos priorités.</p>
     <ul><li>Rapport d’audit et de diagnostic</li><li>Analyse des risques et des vulnérabilités</li><li>Évaluation des dispositifs existants</li><li>Identification des besoins de protection</li><li>Synthèse des priorités</li></ul></article>
-   <article class="card"><div class="num">02</div><h3>Conseil en sécurité-sûreté</h3><p>Comprendre les solutions humaines, techniques et organisationnelles adaptées.</p>
+   <article class="card"><img class="ph" src="images/conseil.webp" alt="Professionnel en costume examinant un dossier" loading="lazy" width="1000" height="667"><div class="num">02</div><h3>Conseil en sécurité-sûreté</h3><p>Comprendre les solutions humaines, techniques et organisationnelles adaptées.</p>
     <ul><li>Rapport de préconisations personnalisé</li><li>Présentation des solutions adaptées</li><li>Plan d’action de sécurisation</li><li>Hiérarchisation des investissements</li><li>Estimation budgétaire indicative</li></ul></article>
-   <article class="card"><div class="num">03</div><h3>Préparation de projet</h3><p>Formaliser vos besoins et préparer la consultation des professionnels.</p>
+   <article class="card"><img class="ph" src="images/projet.webp" alt="Équipe de projet réunie autour d’une table de conférence" loading="lazy" width="1000" height="667"><div class="num">03</div><h3>Préparation de projet</h3><p>Formaliser vos besoins et préparer la consultation des professionnels.</p>
     <ul><li>Dossier de préparation du projet</li><li>Expression des besoins</li><li>Cahier des charges fonctionnel, selon la mission</li><li>Identification des compétences nécessaires</li><li>Synthèse d’aide à la décision</li></ul></article>
   </div>
   <div class="dossier">
@@ -202,6 +209,7 @@ input::placeholder,textarea::placeholder{color:#ffffff;opacity:1}.light input::p
  <div class="wrap">
   <p class="eyebrow">03 · Méthode</p>
   <h2>Un projet clair avant toute consultation.</h2>
+  <img class="banner" src="images/demarche.webp" alt="Réunion de travail dans une salle vitrée" loading="lazy" width="1600" height="1066">
   <div class="steps">
    <div class="step"><b>01</b><h3>Écouter</h3><p>Comprendre vos attentes.</p></div>
    <div class="step"><b>02</b><h3>Analyser</h3><p>Évaluer vos besoins et vos risques.</p></div>
@@ -218,6 +226,7 @@ input::placeholder,textarea::placeholder{color:#ffffff;opacity:1}.light input::p
   <h2>Conseiller d’abord. Orienter ensuite.</h2>
   <div class="split">
    <div>
+    <img class="pic" src="images/reseau.webp" alt="Deux personnes examinent un dossier lors d’un entretien" loading="lazy" width="1000" height="667" style="margin-bottom:26px">
     <h3>Notre rôle</h3>
     <p>NOAMIS conseille et prépare votre projet. Les installations et interventions opérationnelles sont réalisées par les professionnels concernés, que vous choisissez en connaissance de cause.</p>
     <p>Nous ne remplaçons ni un installateur, ni un opérateur de surveillance, ni un agent de sécurité.</p>
@@ -230,10 +239,12 @@ input::placeholder,textarea::placeholder{color:#ffffff;opacity:1}.light input::p
     </ul>
    </div>
   </div>
-  <div style="margin-top:48px">
+  <div class="faqwrap"><div>
    <details><summary>Pourquoi consulter NOAMIS avant un prestataire ?</summary><p>Pour clarifier vos besoins et préparer un projet cohérent avant de solliciter des propositions commerciales.</p></details>
    <details><summary>NOAMIS installe-t-il des équipements de sécurité ?</summary><p>Non. Notre offre porte sur le conseil et la préparation de projet. Les installations et interventions opérationnelles relèvent des professionnels concernés.</p></details>
    <details><summary>Puis-je être orienté vers des professionnels ?</summary><p>Oui, selon vos besoins et les compétences disponibles dans notre réseau.</p></details>
+  </div>
+   <img class="pic" src="images/faq.webp" alt="Salle de réunion donnant sur la ville au coucher du soleil" loading="lazy" width="1000" height="667">
   </div>
  </div>
 </section>
@@ -244,6 +255,7 @@ input::placeholder,textarea::placeholder{color:#ffffff;opacity:1}.light input::p
   <h2>Parlons de votre projet.</h2>
   <div class="contact" style="margin-top:44px">
    <div class="side">
+    <img class="pic" src="images/contact.webp" alt="Poignée de main lors d’un rendez-vous professionnel" loading="lazy" width="1000" height="667">
     <p>Un premier échange gratuit et confidentiel pour préciser votre besoin.</p>
     <p><a class="btn" href="https://calendly.com/tarikbelatta/30min" rel="noopener">Réserver un créneau</a></p>
     <p>Ou écrivez-nous : <a href="mailto:contact@noamis.fr">contact@noamis.fr</a></p>
