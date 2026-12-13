@@ -317,6 +317,15 @@ html{scroll-padding-top:calc(var(--hh) + 6px)}
 .stepsx b{display:block;color:var(--goldd);font-size:13px;letter-spacing:.16em;margin-bottom:8px}
 .stepsx h3{font-size:19px;margin-bottom:6px}
 .stepsx p{margin:0;font-size:15px}
+
+/* En-têtes de section : texte + image corporate */
+.sechead{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;margin-bottom:56px}
+.sechead.rev{grid-template-columns:1fr 1.05fr}
+.sechead.rev .pic{order:-1}
+.sechead h2{max-width:none}
+.sechead .intro{max-width:none}
+.sechead .pic{aspect-ratio:3/2}
+@media (max-width:900px){.sechead,.sechead.rev{grid-template-columns:1fr;gap:28px;margin-bottom:40px}.sechead.rev .pic{order:0}}
 @media (max-width:1040px){.offers,.net{grid-template-columns:repeat(2,1fr)}.src{grid-template-columns:repeat(2,1fr)}.stepsx{grid-template-columns:repeat(3,1fr)}.formulas{grid-template-columns:repeat(2,1fr)}.formulas div:nth-child(2){border-right:0}.formulas div:nth-child(-n+2){border-bottom:1px solid var(--black)}}
 @media (max-width:900px){
  :root{--hh:62px}
