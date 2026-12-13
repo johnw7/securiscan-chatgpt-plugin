@@ -337,3 +337,70 @@ html{scroll-padding-top:calc(var(--hh) + 6px)}
  .quiz{padding:22px 18px}
 }
 @media (max-width:520px){.stepsx{grid-template-columns:1fr}}
+
+
+/* ====== Refonte « cabinet de confiance » ====== */
+body{font-size:17px;line-height:1.7}
+h1,h2,h3{letter-spacing:-.02em}
+h1{font-weight:700}
+section h2{font-weight:700;font-size:clamp(30px,3.8vw,46px);line-height:1.12}
+.eyebrow{display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:34px;height:2px;background:currentColor;flex:0 0 auto}
+.intro{font-size:18px}
+
+.util{background:var(--gold);color:var(--black);font-size:13px;letter-spacing:.02em}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:36px;flex-wrap:wrap}
+.util a{color:var(--black);text-decoration:none;font-weight:600;margin-left:22px}
+.util a:hover{text-decoration:underline}
+.util .ul{display:flex}
+
+header.top{border-bottom:1px solid var(--gold)}
+.brand{font-size:17px}
+.hdrbtn{padding:11px 22px;font-size:14px}
+
+.hero{position:relative;padding:150px 0 72px}
+.hero::after{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--gold)}
+.hero h1{font-size:clamp(38px,5.8vw,70px);line-height:1.06;max-width:14em}
+.hero .stats{margin-top:96px}
+
+.trust{background:var(--white);color:var(--black);padding:84px 0;border-bottom:1px solid var(--black)}
+.trust .eyebrow{color:var(--goldd);margin-bottom:34px}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:3px solid var(--gold)}
+.titem{padding:30px 28px 8px 0}
+.titem+.titem{padding-left:28px;border-left:1px solid var(--black)}
+.titem svg{color:var(--goldd);margin-bottom:16px;display:block}
+.titem h3{font-size:20px;margin-bottom:10px}
+.titem p{margin:0;font-size:15.5px}
+
+.card{border-top:3px solid var(--gold)}
+.light .card{border-top:3px solid var(--goldd)}
+.card .body{padding:28px 26px 30px}
+.card h3{font-size:21px}
+.benefit{border-top:3px solid var(--gold)}
+.light .benefit{border-top-color:var(--goldd)}
+section.light{border-top:0}
+section.dark+section.light,section.light+section.dark{border-top:1px solid var(--gold)}
+.pic{border-width:1px}
+.split{gap:72px}
+.step{padding-top:28px}
+.band{padding:72px 0}
+footer{padding:72px 0 28px}
+.fcols h4{border-bottom:1px solid var(--gold);padding-bottom:12px}
+
+@media (max-width:1040px){
+ .tgrid{grid-template-columns:repeat(2,1fr)}
+ .titem:nth-child(3){padding-left:0;border-left:0}
+ .titem:nth-child(n+3){border-top:1px solid var(--black);margin-top:20px}
+}
+@media (max-width:820px){
+ .util .wrap>span:first-child{display:none}
+ .util .ul{width:100%;justify-content:space-between}
+ .util a{margin-left:0}
+ .hero{padding:96px 0 48px}
+ .hero .stats{margin-top:56px}
+ .trust{padding:60px 0}
+ .tgrid{grid-template-columns:1fr}
+ .titem,.titem+.titem{padding:26px 0 6px;border-left:0}
+ .titem+.titem{border-top:1px solid var(--black)}
+ .titem:nth-child(n+3){margin-top:0}
+}
