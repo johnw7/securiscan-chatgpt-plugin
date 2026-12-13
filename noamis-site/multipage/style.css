@@ -177,6 +177,7 @@ html{scroll-padding-top:calc(var(--hh) + 8px)}
 .dd a{display:block;padding:11px 20px;font-size:14px;text-decoration:none;color:var(--white)}
 .dd a:hover,.dd a[aria-current]{color:var(--gold2);background:var(--black);text-decoration:underline}
 .mm{display:none}
+.mm,.mm:last-of-type{border:0;padding:0}
 .mm summary{list-style:none;cursor:pointer;border:1px solid var(--gold);padding:9px 16px;font-size:14px;color:var(--gold2);border-radius:2px;display:block}
 .mm summary::after,.mm[open] summary::after{content:none}
 .mm[open] summary{background:var(--gold);color:var(--black)}
