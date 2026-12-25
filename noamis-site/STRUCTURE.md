@@ -29,3 +29,11 @@ la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adres
 1. Garder une copie du site actuel.
 2. Remplacer les fichiers HTML par ceux de ce dossier et ajouter `noamis.css`, `noamis.js`, `_redirects` et `sitemap.xml`.
 3. Vérifier que `/diagnostic` s'ouvre sans `.html`, puis envoyer une demande de test avec le formulaire.
+
+## Direction visuelle et photos
+
+- Police : Hanken Grotesk, hébergée dans `fonts/` (licence OFL, voir `fonts/LICENCE-OFL.txt`).
+- Couleurs : noir, or, blanc et gris clair. Boutons noirs sur fond clair, or sur fond sombre.
+- Photos : dossier `images/`. Ce sont de vraies photographies d'illustration, sans image générée par IA. Elles viennent d'Unsplash (licence gratuite, usage commercial autorisé), sauf `camera-facade.webp` et `plans.webp`, reprises des photos déjà présentes sur le site.
+- Elles illustrent les sujets : elles ne montrent ni les locaux, ni l'équipe, ni les clients de NOAMIS.
+- À la mise en ligne, envoyer aussi `images/` et `fonts/`, et garder les dossiers `assets/`, `parcours-images/` et les PDF du site actuel.

@@ -42,7 +42,7 @@ const q=new URLSearchParams(location.search),op=[...$('profil').options].some(o=
 const of=['Essentiel','Projet','Sérénité','360'].includes(q.get('offre'))?demande(q.get('offre')):'';
 if(op||of)remplir(op,of);
 // Anciennes adresses de l'accueil encore présentes dans des liens partagés.
-const ANCIENS={tarifs:'services',offres:'services',expertises:'services',essentiel:'services',projet:'services',serenite:'services','noamis-360':'services',profils:'pour-qui',habitat:'pour-qui',commerce:'pour-qui',business:'pour-qui',executive:'pour-qui',prestige:'pour-qui',documents:'methode',reseau:'methode',engagements:'pourquoi',recommandations:'fondateur',quiz:'diagnostic'};
+const ANCIENS={tarifs:'services',offres:'services',expertises:'services',essentiel:'services',projet:'services',serenite:'services',profils:'pour-qui',habitat:'pour-qui',commerce:'pour-qui',business:'pour-qui',executive:'pour-qui',prestige:'pour-qui',documents:'methode',reseau:'methode',engagements:'pourquoi',quiz:'diagnostic'};
 const vers=ANCIENS[location.hash.slice(1)];if(vers&&!document.getElementById(location.hash.slice(1)))location.replace('#'+vers);
 }
 
