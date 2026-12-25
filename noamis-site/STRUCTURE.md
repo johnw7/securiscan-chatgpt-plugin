@@ -50,6 +50,7 @@ la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adres
 | Confidentiel | 2 900 € | sur devis |
 
 Suivi à l'année (NOAMIS 360) : 390 € par mois. Plan de sûreté sur 12 mois : 2 900 €. Atelier de crise : 1 190 €.
+Préparer et choisir : le prix de départ comprend la comparaison de trois devis. Au-delà, sur devis.
 Être suivi : le prix de départ comprend trois points d'avancement et une visite de réception. Au-delà, sur devis.
 Déduction : si le client continue dans les 60 jours pour le même site, le prix de l'étape est déduit de l'offre suivante (voir CGV, article 4).
 Pour changer un prix, chercher l'ancien montant dans tous les fichiers `.html` et dans `noamis.js`.
