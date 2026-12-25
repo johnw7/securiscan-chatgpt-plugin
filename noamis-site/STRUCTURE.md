@@ -39,7 +39,7 @@ la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adres
 - À la mise en ligne, envoyer aussi `images/` et `fonts/`, et garder les dossiers `assets/`, `parcours-images/` et les PDF du site actuel.
 - Univers haut de gamme : demeures, joaillerie, aviation d'affaires, boiseries. Aucune marque lisible. Retouches mineures : immatriculation du jet effacée, barbecue assombri sur la photo d'accueil.
 
-## Prix de départ (proposés d'après le marché, à valider par NOAMIS)
+## Prix de départ (validés par NOAMIS le 25 décembre 2026)
 
 | Mission | Domicile ou petit commerce | Entreprise |
 |---|---|---|
