@@ -35,7 +35,8 @@ la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adres
 - Couleurs : noir, or, blanc et gris clair. Boutons noirs sur fond clair, or sur fond sombre.
 - Photos : dossier `images/`. Ce sont de vraies photographies d'illustration, sans image générée par IA. Elles viennent d'Unsplash (licence gratuite, usage commercial autorisé), sauf `camera-facade.webp`, reprise des photos déjà présentes sur le site.
 - Elles illustrent les sujets : elles ne montrent ni les locaux, ni l'équipe, ni les clients de NOAMIS.
-- À la mise en ligne, envoyer aussi `images/` et `fonts/`, et garder les dossiers `assets/`, `parcours-images/` et les PDF du site actuel.
+- `documents/noamis-exemple-fictif-rapport-commerce.pdf` : exemple de rapport, entièrement inventé, proposé sur `/diagnostic` et `/solutions/surete-commerces`.
+- À la mise en ligne, envoyer aussi `images/`, `fonts/` et `documents/`, et garder les dossiers `assets/`, `parcours-images/` et les PDF du site actuel.
 - Univers haut de gamme : demeures, joaillerie, aviation d'affaires, boiseries. Aucune marque lisible. Retouches mineures : immatriculation du jet effacée, barbecue assombri sur la photo d'accueil.
 
 ## Prix de départ (validés par NOAMIS le 25 décembre 2026)
