@@ -1,6 +1,6 @@
 # noamis.fr : nouvelle structure
 
-25 pages, un seul menu, un seul style (`noamis.css`) et un seul script (`noamis.js`).
+24 pages, un seul menu, un seul style (`noamis.css`) et un seul script (`noamis.js`).
 Les images et les PDF restent ceux déjà en ligne (`/assets`, `/parcours-images`, `/ressources/*.pdf`) :
 ne pas les supprimer lors de la mise en ligne.
 
@@ -9,10 +9,9 @@ ne pas les supprimer lors de la mise en ligne.
 | Rubrique | Pages |
 | --- | --- |
 | Accueil | `/` (pré-diagnostic et contact inclus) |
-| Services | `/diagnostic`, `/dossier-surete`, `/pilotage`, `/accompagnements` (formules, NOAMIS 360, missions ciblées) |
-| Missions ciblées | `/diagnostic-surete-express`, `/plan-surete-sur-mesure`, `/choisir-prestataire-securite`, `/atelier-preparation-crise` |
+| Offres | `/accompagnements` (tous les prix), `/second-avis-devis`, `/diagnostic` (Faire le point), `/dossier-surete` (Préparer et choisir), `/pilotage` (Être suivi), `/confidentiel` |
+| Options entreprises | `/plan-surete-sur-mesure`, `/atelier-preparation-crise` |
 | Pour qui | `/solutions/surete-residentielle`, `/solutions/surete-commerces`, `/solutions/surete-entreprises`, `/solutions/surete-personnes-exposees`, `/collectivites-prevention-securite` |
-| Mission liée aux entreprises et dirigeants | `/anticipation-analyse-des-risques` |
 | Ressources | `/ressources/`, `/prevention-cambriolage-home-jacking`, `/faq`, `/recommandations` |
 | Cabinet | `/methode`, `/a-propos`, `/reseau` |
 | Légal | `/mentions`, `/politique-confidentialite`, `/cgv` |
@@ -21,7 +20,7 @@ ne pas les supprimer lors de la mise en ligne.
 
 ## Pages fusionnées
 
-`_redirects` contient les 16 redirections 301. Si l'hébergeur ne lit pas ce fichier,
+`_redirects` contient les 19 redirections 301. Si l'hébergeur ne lit pas ce fichier,
 la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adresse.
 
 ## Mise en ligne
@@ -41,11 +40,14 @@ la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adres
 
 ## Prix de départ (validés par NOAMIS le 25 décembre 2026)
 
-| Mission | Domicile ou petit commerce | Entreprise |
+| Offre | Domicile ou petit commerce | Entreprise |
 |---|---|---|
-| Faire le point (Essentiel) | 390 € | 690 € |
-| Préparer et choisir (Projet) | 990 € | 1 690 € |
-| Être suivi jusqu'au bout (Sérénité) | 1 690 € | 2 900 € |
+| Second avis sur devis | 190 € | 190 € |
+| Faire le point | 390 € | 690 € |
+| Préparer et choisir (recommandé) | 990 € | 1 690 € |
+| Être suivi | 1 690 € | 2 900 € |
+| Confidentiel | 2 900 € | sur devis |
 
-NOAMIS 360 : 390 € par mois. Diagnostic express : 690 €. Plan sur mesure : 2 900 €. Aide au choix d'un prestataire : 1 490 €. Atelier de crise : 1 190 €.
-Pour changer un prix, le modifier dans `index.html`, `noamis.js`, `accompagnements.html`, `faq.html`, `diagnostic.html` et la page de la mission.
+Suivi à l'année (NOAMIS 360) : 390 € par mois. Plan de sûreté sur 12 mois : 2 900 €. Atelier de crise : 1 190 €.
+Déduction : si le client continue dans les 60 jours pour le même site, le prix de l'étape est déduit de l'offre suivante (voir CGV, article 4).
+Pour changer un prix, chercher l'ancien montant dans tous les fichiers `.html` et dans `noamis.js`.
