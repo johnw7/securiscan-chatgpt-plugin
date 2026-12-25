@@ -38,3 +38,14 @@ la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adres
 - Elles illustrent les sujets : elles ne montrent ni les locaux, ni l'équipe, ni les clients de NOAMIS.
 - À la mise en ligne, envoyer aussi `images/` et `fonts/`, et garder les dossiers `assets/`, `parcours-images/` et les PDF du site actuel.
 - Univers haut de gamme : demeures, joaillerie, aviation d'affaires, boiseries. Aucune marque lisible. Retouches mineures : immatriculation du jet effacée, barbecue assombri sur la photo d'accueil.
+
+## Prix de départ (proposés d'après le marché, à valider par NOAMIS)
+
+| Mission | Domicile ou petit commerce | Entreprise |
+|---|---|---|
+| Faire le point (Essentiel) | 390 € | 690 € |
+| Préparer et choisir (Projet) | 990 € | 1 690 € |
+| Être suivi jusqu'au bout (Sérénité) | 1 690 € | 2 900 € |
+
+NOAMIS 360 : 390 € par mois. Diagnostic express : 690 €. Plan sur mesure : 2 900 €. Aide au choix d'un prestataire : 1 490 €. Atelier de crise : 1 190 €.
+Pour changer un prix, le modifier dans `index.html`, `noamis.js`, `accompagnements.html`, `faq.html`, `diagnostic.html` et la page de la mission.

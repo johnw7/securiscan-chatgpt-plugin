@@ -16,11 +16,12 @@ document.querySelectorAll('[data-offre]').forEach(a=>a.addEventListener('click',
 
 // Pré-diagnostic : profil, puis besoin.
 const PROFILS=[['Particuliers','Particulier'],['Commerces','Commerçant'],['Entreprises','Entreprise'],['Dirigeants','Dirigeant'],['Personnes exposées','Personne exposée']];
+const NOMS={Essentiel:'Faire le point',Projet:'Préparer et choisir','Sérénité':'Être suivi jusqu’au bout','360':'Un conseiller toute l’année'};
 const BESOINS=[
- ['Essentiel','Comprendre mes risques et mes priorités','Le diagnostic identifie vos risques et classe les actions par priorité.'],
- ['Projet','Préparer un projet ou comparer des devis','Nous formalisons vos besoins et comparons les offres avec vous.'],
- ['Sérénité','Être accompagné pendant la réalisation','Nous coordonnons les prestataires et suivons les engagements jusqu’à la réception.'],
- ['360','Avoir un conseiller toute l’année','Un rendez-vous confidentiel chaque mois et une synthèse écrite.'],
+ ['Essentiel','Comprendre mes risques et mes priorités','Le diagnostic identifie vos risques et classe les actions par priorité. À partir de 390 €.'],
+ ['Projet','Préparer un projet ou comparer des devis','Nous formalisons vos besoins et comparons les offres avec vous. À partir de 990 €.'],
+ ['Sérénité','Être accompagné pendant la réalisation','Nous coordonnons les prestataires et suivons les engagements jusqu’à la réception. À partir de 1 690 €.'],
+ ['360','Avoir un conseiller toute l’année','Un rendez-vous confidentiel chaque mois et une synthèse écrite. À partir de 390 € par mois.'],
  ['','Je ne sais pas encore','Un premier échange gratuit de 30 minutes permet de préciser votre besoin.']];
 const quiz=$('quiz');let profil='';
 const el=(t,c,x)=>{const n=document.createElement(t);n.className=c;n.textContent=x;return n};
@@ -34,7 +35,7 @@ const resultat=([offre,,texte])=>{
  const r=el('div','row',''),a=el('a','btn',offre?'Demander un devis':'Nous écrire'),c=el('a','btn o','Réserver un échange gratuit');
  a.href='#contact';a.addEventListener('click',()=>remplir(profil,offre?demande(offre):'Je souhaite un premier échange pour préciser mon besoin.'));
  c.href='https://calendly.com/tarikbelatta/30min';c.rel='noopener';offre?r.append(a,c):r.append(c,a);
- montrer([el('p','pas','Notre orientation'),el('h3','',offre?'NOAMIS '+offre:'Un premier échange gratuit'),el('p','',texte),el('p','note','Cette orientation est indicative. Elle ne remplace pas un diagnostic.'),r,retour('Recommencer',()=>etape1(true))],true)};
+ montrer([el('p','pas','Notre orientation'),el('h3','',offre?NOMS[offre]+' (NOAMIS '+offre+')':'Un premier échange gratuit'),el('p','',texte),el('p','note','Cette orientation est indicative. Elle ne remplace pas un diagnostic.'),r,retour('Recommencer',()=>etape1(true))],true)};
 etape1(false);
 
 // Lien depuis une autre page : /?profil=Commerces&offre=Projet#contact
