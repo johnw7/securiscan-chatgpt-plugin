@@ -17,189 +17,7 @@
 <meta property="og:image" content="https://www.noamis.fr/assets/noamis-apercu-whatsapp-noir.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"NOAMIS Sûreté Conseil","url":"https://www.noamis.fr/","email":"contact@noamis.fr","telephone":"+33613249680","image":"https://www.noamis.fr/parcours-images/logo.png","logo":"https://www.noamis.fr/parcours-images/logo.png","founder":{"@type":"Person","name":"Tarik Belattar"},"address":{"@type":"PostalAddress","postalCode":"78100","addressLocality":"Saint-Germain-en-Laye","addressCountry":"FR"}}</script>
-<style>
-:root{color-scheme:light;--noir:#0b0b0b;--nuit:#171717;--or:#c5a059;--or2:#d4b77d;--bronze:#75591d;--blanc:#fff;--pierre:#f5f3ee;--gris:#55514a;--trait:#d6d1c6}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:140px}
-body{margin:0;background:var(--blanc);color:var(--noir);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-h1,h2,h3,p,ul,ol{margin:0}
-h1{font-size:clamp(34px,5vw,54px);line-height:1.07;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
-h3{font-size:20px;line-height:1.3}
-:focus-visible{outline:3px solid var(--or);outline-offset:3px}
-[hidden]{display:none!important}
-.w{width:min(1200px,100% - 40px);margin-inline:auto}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 24px;border:1px solid var(--or);border-radius:3px;background:var(--or);color:var(--noir);font-weight:600;font-size:16px;line-height:1.3;font-family:inherit;text-decoration:none;text-align:center;cursor:pointer}
-.btn:hover{background:var(--or2)}
-.btn.o{background:transparent;color:inherit}.btn.o:hover{background:rgba(197,160,89,.16)}
-.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.lien{font-weight:600;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:5px;text-decoration-thickness:2px}
-section{padding:80px 0}
-.noir{background:var(--noir);color:#fff}
-.pierre{background:var(--pierre)}
-.tete{max-width:720px;margin-bottom:40px}
-.tete p{margin-top:14px;color:var(--gris);font-size:18px}
-.noir .tete p{color:#cfcac0}
-
-/* En-tête */
-header{position:sticky;top:0;z-index:20;background:var(--noir);color:#fff;border-bottom:1px solid #2c2a26}
-.bar{display:flex;align-items:center;gap:24px;min-height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.09em;text-decoration:none}
-.logo img{width:38px;height:38px}
-nav.p{display:flex;gap:2px;margin-left:auto}
-nav.p>a,nav.p summary{display:flex;align-items:center;min-height:44px;padding:0 13px;font-weight:500;text-decoration:none;cursor:pointer;list-style:none;border-radius:3px}
-nav.p summary::-webkit-details-marker{display:none}
-nav.p summary::after{content:"";width:7px;height:7px;margin:-4px 0 0 9px;border:solid var(--or);border-width:0 2px 2px 0;transform:rotate(45deg)}
-nav.p details[open] summary::after{transform:rotate(225deg);margin-top:4px}
-nav.p>a:hover,nav.p summary:hover{color:var(--or2)}
-nav.p details>div{position:absolute;left:0;right:0;top:100%;background:#fff;color:var(--noir);box-shadow:0 24px 40px rgba(0,0,0,.25)}
-nav.p ul{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:28px 0;list-style:none}
-nav.p .five{grid-template-columns:repeat(5,1fr)}
-nav.p li a{display:block;height:100%;padding:16px;text-decoration:none;border-radius:3px}
-nav.p li a:hover{background:var(--pierre)}
-nav.p li b{display:block}nav.p li span{color:var(--gris);font-size:14px;line-height:1.45;display:block;margin-top:4px}
-#burger{display:none;margin-left:auto;min-height:44px;padding:0 14px;border:1px solid var(--or);border-radius:3px;background:none;color:#fff;font-weight:600;font-size:16px;font-family:inherit;cursor:pointer}
-
-/* Accueil */
-.hero{background:linear-gradient(90deg,#0a0a0a 0%,rgba(10,10,10,.88) 48%,rgba(10,10,10,.3) 100%),url('/parcours-images/hero.webp') center/cover;color:#fff;padding:96px 0 104px}
-.hero h1{max-width:760px}
-.hero p{max-width:610px;margin-top:22px;font-size:19px;color:#e9e5dc}
-.hero .faits{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:32px;padding:0;list-style:none;color:var(--or2);font-weight:500}
-.ancres{position:sticky;top:73px;z-index:10;background:var(--pierre);border-bottom:1px solid var(--trait)}
-.ancres .w{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
-.ancres a{flex:none;display:flex;align-items:center;min-height:50px;font-weight:600;font-size:15px;text-decoration:none}
-.ancres a:hover{color:var(--bronze)}
-
-/* Services */
-.serv{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--trait)}
-.serv article{display:flex;flex-direction:column;padding:32px;border-left:1px solid var(--trait)}
-.serv article:first-child{border:0}
-.serv .q{color:var(--bronze);font-weight:600;margin-bottom:10px}
-.serv h3{font-size:25px;letter-spacing:-.01em}
-.serv h3+p{margin-top:10px;color:var(--gris)}
-.liste{margin:22px 0;padding:0;list-style:none}
-.liste li{position:relative;padding:7px 0 7px 28px}
-.liste li::before{content:"";position:absolute;left:3px;top:13px;width:7px;height:12px;border:solid var(--or);border-width:0 2px 2px 0;transform:rotate(42deg)}
-.serv dl{margin:auto 0 22px;padding-top:18px;border-top:1px solid var(--trait)}
-dt{font-weight:600}dd{margin:2px 0 0;color:var(--gris)}
-.abo{display:grid;grid-template-columns:1.1fr 1fr;margin-top:24px;background:var(--noir);color:#fff}
-.abo>div{padding:44px 40px}
-.abo h3{font-size:27px;letter-spacing:-.01em}.abo p{margin-top:12px;color:#d8d3c9}
-.abo img{width:100%;height:100%;object-fit:cover}
-.note{margin-top:20px;color:var(--gris);font-size:15px}
-
-/* Profils */
-.prof{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.prof a{display:flex;flex-direction:column;background:#fff;text-decoration:none;border-bottom:3px solid var(--or)}
-.prof img{width:100%;aspect-ratio:1;object-fit:cover}
-.prof div{padding:20px 18px 24px}.prof p{margin-top:6px;color:var(--gris);font-size:15px;line-height:1.5}
-.prof a:hover h3{color:var(--bronze)}
-
-/* Pourquoi */
-.pq{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
-.pq div{border-top:2px solid var(--or);padding-top:20px}
-.pq p{margin-top:8px;color:#cfcac0}
-
-/* Méthode */
-.meth{display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:start}
-.meth ol{padding:0;list-style:none;counter-reset:e}
-.meth li{counter-increment:e;display:grid;grid-template-columns:52px 1fr;padding:18px 0;border-top:1px solid var(--trait)}
-.meth li::before{content:counter(e);grid-row:span 2;font-size:28px;font-weight:700;line-height:1.1;color:#a68a4c}
-.meth li p{color:var(--gris)}
-.doc{background:var(--pierre);padding:32px}
-.doc img{width:220px;margin:0 auto 24px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
-.doc p{margin:8px 0 18px;color:var(--gris)}
-
-/* Fondateur */
-.fond{display:grid;grid-template-columns:360px 1fr;gap:64px;align-items:center}
-.fond img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.fond .txt{max-width:620px;margin-top:18px;font-size:18px;color:#e0dbd1}
-.avis{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
-blockquote{margin:0;border-top:1px solid #4a4436;padding-top:18px}
-blockquote footer{margin-top:12px;color:var(--or2);font-size:14px}
-
-/* Pré-diagnostic */
-.diag{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
-.diag .tete{margin:0}
-.quiz{background:#fff;border:1px solid var(--trait);padding:32px;min-height:440px}
-.quiz .pas{color:var(--bronze);font-weight:600;font-size:15px}
-.quiz h3{font-size:24px;margin:6px 0 20px}.quiz h3:focus{outline:0}
-.opt{display:block;width:100%;min-height:50px;margin-top:10px;padding:12px 18px;border:1px solid var(--trait);border-radius:3px;background:#fff;color:var(--noir);font-weight:500;font-size:16px;line-height:1.4;font-family:inherit;text-align:left;cursor:pointer}
-.opt:hover{border-color:var(--or);background:var(--pierre)}
-.retour{min-height:44px;margin-top:14px;padding:0;border:0;background:none;color:var(--gris);font-size:16px;font-family:inherit;text-decoration:underline;cursor:pointer}
-
-/* Ressources, FAQ */
-.res{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
-.res a{display:block;padding:24px 0;border-top:2px solid var(--noir);text-decoration:none}
-.res p{margin:8px 0 14px;color:var(--gris)}.res a:hover h3{color:var(--bronze)}
-.faq{display:grid;grid-template-columns:1fr 1.7fr;gap:56px}
-.faq details{border-top:1px solid var(--trait)}.faq details:last-child{border-bottom:1px solid var(--trait)}
-.faq summary{display:flex;justify-content:space-between;gap:20px;padding:18px 0;font-weight:600;font-size:17px;cursor:pointer;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--bronze);font-size:24px;line-height:1}
-.faq [open] summary::after{content:"–"}
-.faq details p{padding:0 40px 20px 0;color:var(--gris)}
-
-/* Contact */
-.cont{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}
-.cont .dir{margin:32px 0 0;padding:0;list-style:none}
-.cont .dir li{padding:16px 0;border-top:1px solid #35322c}
-.cont .dir span{display:block;color:#bdb8ae;font-size:15px}.cont .dir a{font-size:19px;font-weight:600;overflow-wrap:anywhere}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;color:var(--noir);padding:32px}
-form .l{grid-column:1/-1}
-label{display:block;font-weight:600;font-size:15px}
-input,select,textarea{display:block;width:100%;min-height:48px;margin-top:6px;padding:11px 12px;border:1px solid #8b8578;border-radius:3px;background:#fff;color:var(--noir);font-size:16px;line-height:1.4;font-family:inherit}
-.ok{display:flex;gap:12px;font-weight:400}.ok input{flex:none;width:22px;min-height:22px;height:22px;margin:1px 0 0;accent-color:var(--bronze)}
-.hp{position:absolute;left:-9999px}
-form small{color:var(--gris);font-size:14px}
-#avis-envoi{font-weight:600;color:var(--bronze)}
-
-/* Pied */
-.pied{background:var(--noir);color:#cfcac0;border-top:1px solid #35322c;padding:56px 0 32px}
-.pied .w>div:first-child{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
-.pied h2{font-size:16px;letter-spacing:0;color:#fff;margin-bottom:10px}
-.pied ul{padding:0;list-style:none}.pied li a{display:inline-block;padding:6px 0;text-decoration:none}.pied a:hover{color:var(--or2)}
-.pied .logo{color:#fff;margin-bottom:14px}
-.leg{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:40px;padding-top:20px;border-top:1px solid #35322c;font-size:14px}
-
-@media(max-width:1020px){
- html{scroll-padding-top:130px}
- #burger{display:block}
- header .btn{display:none}
- nav.p{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;margin:0;padding:8px 20px 28px;background:var(--noir);max-height:calc(100dvh - 73px);overflow:auto}
- nav.p.ouvert{display:flex}
- nav.p>a,nav.p summary{min-height:54px;padding:0;border-bottom:1px solid #2c2a26;font-size:18px}
- nav.p summary::after{margin-left:auto;margin-right:6px}
- nav.p details>div{position:static;background:none;color:#fff;box-shadow:none}
- nav.p details .w{width:100%}
- nav.p ul,nav.p .five{grid-template-columns:1fr;padding:8px 0 14px;gap:0}
- nav.p li a{padding:10px 14px}nav.p li a:hover{background:var(--nuit)}nav.p li span{color:#bdb8ae;margin:0}
- .serv,.pq,.avis,.res{grid-template-columns:1fr}
- .serv article{border-left:0;border-top:1px solid var(--trait)}
- .pq{grid-template-columns:1fr 1fr}
- .prof{grid-template-columns:repeat(3,1fr)}
- .meth,.diag,.faq,.cont,.abo,.fond{grid-template-columns:1fr;gap:40px}
- .abo{gap:0}.abo img{max-height:280px}
- .fond img{max-width:300px}
- .pied .w>div:first-child{grid-template-columns:1fr 1fr}
-}
-@media(max-width:600px){
- section{padding:56px 0}.hero{padding:56px 0 60px}.hero p{font-size:18px}
- .tete{margin-bottom:28px}
- .btn{width:100%}
- .serv article,.quiz,form,.doc{padding:24px 20px}.abo>div{padding:32px 20px}
- .prof{grid-template-columns:1fr;gap:10px}
- .prof a{flex-direction:row;align-items:center;border-bottom:0;border-left:3px solid var(--or)}
- .prof img{width:104px;height:112px;flex:none;aspect-ratio:auto}.prof div{padding:16px}
- .pq{grid-template-columns:1fr;gap:24px}
- .quiz{min-height:0}
- form{grid-template-columns:1fr}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="/noamis.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -208,11 +26,12 @@ form small{color:var(--gris);font-size:14px}
   <a class="logo" href="/"><img src="/parcours-images/logo.png" alt="" width="38" height="38">NOAMIS</a>
   <button id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav class="p" id="menu" aria-label="Navigation principale">
-   <details name="menu"><summary>Services</summary><div><ul class="w">
+   <details name="menu"><summary>Services</summary><div><ul class="w five">
     <li><a href="/diagnostic"><b>Diagnostic</b><span>Connaître vos risques et vos priorités.</span></a></li>
     <li><a href="/dossier-surete"><b>Préparation du projet</b><span>Cahier des besoins, budget et comparaison des devis.</span></a></li>
     <li><a href="/pilotage"><b>Suivi de la réalisation</b><span>Coordination des prestataires jusqu’à la réception.</span></a></li>
     <li><a href="/accompagnements#noamis-360"><b>NOAMIS 360</b><span>Votre référent sûreté, chaque mois.</span></a></li>
+    <li><a href="/accompagnements#missions"><b>Missions ciblées</b><span>Un besoin précis, une durée fixée.</span></a></li>
    </ul></div></details>
    <details name="menu"><summary>Pour qui</summary><div><ul class="w five">
     <li><a href="/solutions/surete-residentielle"><b>Particuliers</b><span>Domicile et famille</span></a></li>
@@ -369,52 +188,13 @@ form small{color:var(--gris);font-size:14px}
 <footer class="pied"><div class="w">
  <div>
   <div><a class="logo" href="/"><img src="/parcours-images/logo.png" alt="" width="38" height="38" loading="lazy">NOAMIS</a><p>Cabinet indépendant de conseil<br>en sécurité et sûreté.</p></div>
-  <div><h2>Services</h2><ul><li><a href="/diagnostic">Diagnostic</a></li><li><a href="/dossier-surete">Préparation du projet</a></li><li><a href="/pilotage">Suivi de la réalisation</a></li><li><a href="/accompagnements#noamis-360">NOAMIS 360</a></li></ul></div>
-  <div><h2>Pour qui</h2><ul><li><a href="/solutions/surete-residentielle">Particuliers</a></li><li><a href="/solutions/surete-commerces">Commerces</a></li><li><a href="/solutions/surete-entreprises">Entreprises</a></li><li><a href="/solutions/surete-personnes-exposees">Dirigeants et personnes exposées</a></li></ul></div>
+  <div><h2>Services</h2><ul><li><a href="/diagnostic">Diagnostic</a></li><li><a href="/dossier-surete">Préparation du projet</a></li><li><a href="/pilotage">Suivi de la réalisation</a></li><li><a href="/accompagnements#noamis-360">NOAMIS 360</a></li><li><a href="/accompagnements#missions">Missions ciblées</a></li></ul></div>
+  <div><h2>Pour qui</h2><ul><li><a href="/solutions/surete-residentielle">Particuliers</a></li><li><a href="/solutions/surete-commerces">Commerces</a></li><li><a href="/solutions/surete-entreprises">Entreprises</a></li><li><a href="/solutions/surete-personnes-exposees">Dirigeants et personnes exposées</a></li><li><a href="/collectivites-prevention-securite">Collectivités</a></li></ul></div>
   <div><h2>Cabinet</h2><ul><li><a href="/a-propos">À propos</a></li><li><a href="/methode">Méthode</a></li><li><a href="/reseau">Réseau de professionnels</a></li><li><a href="/ressources/">Ressources</a></li><li><a href="https://www.linkedin.com/in/tarik-belattar" rel="noopener">LinkedIn</a></li></ul></div>
  </div>
  <div class="leg"><span>NOAMIS Sûreté Conseil</span><a href="/mentions">Mentions légales</a><a href="/politique-confidentialite">Politique de confidentialité</a><a href="/cgv">CGV</a></div>
 </div></footer>
 
-<script>
-{
-const $=id=>document.getElementById(id);
-const menu=$('menu'),burger=$('burger'),volets=[...menu.querySelectorAll('details')];
-const fermer=()=>{menu.classList.remove('ouvert');burger.setAttribute('aria-expanded','false');volets.forEach(d=>d.open=false)};
-burger.addEventListener('click',()=>{const o=menu.classList.toggle('ouvert');burger.setAttribute('aria-expanded',o)});
-volets.forEach(d=>d.addEventListener('toggle',()=>{if(d.open)volets.forEach(x=>{if(x!==d)x.open=false})}));
-document.addEventListener('click',e=>{if(!e.target.closest('header')||e.target.closest('#menu a'))fermer()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')fermer()});
-
-// Pré-remplissage du formulaire, sans écraser un texte saisi par le visiteur.
-let auto='';
-const remplir=(profil,texte)=>{if(profil)$('profil').value=profil;const b=$('besoin');if(!b.value||b.value===auto)b.value=auto=texte};
-const demande=o=>'Je souhaite un devis pour NOAMIS '+o+'.';
-document.querySelectorAll('[data-offre]').forEach(a=>a.addEventListener('click',()=>remplir('',demande(a.dataset.offre))));
-
-// Pré-diagnostic : profil, puis besoin.
-const PROFILS=[['Particuliers','Particulier'],['Commerces','Commerçant'],['Entreprises','Entreprise'],['Dirigeants','Dirigeant'],['Personnes exposées','Personne exposée']];
-const BESOINS=[
- ['Essentiel','Comprendre mes risques et mes priorités','Le diagnostic identifie vos risques et classe les actions par priorité.'],
- ['Projet','Préparer un projet ou comparer des devis','Nous formalisons vos besoins et comparons les offres avec vous.'],
- ['Sérénité','Être accompagné pendant la réalisation','Nous coordonnons les prestataires et suivons les engagements jusqu’à la réception.'],
- ['360','Avoir un conseiller toute l’année','Un rendez-vous confidentiel chaque mois et une synthèse écrite.'],
- ['','Je ne sais pas encore','Un premier échange gratuit de 30 minutes permet de préciser votre besoin.']];
-const quiz=$('quiz');let profil='';
-const el=(t,c,x)=>{const n=document.createElement(t);n.className=c;n.textContent=x;return n};
-const montrer=(noeuds,focus)=>{quiz.replaceChildren(...noeuds);if(focus){const h=quiz.querySelector('h3');h.tabIndex=-1;h.focus({preventScroll:true})}};
-const choix=(x,f)=>{const b=el('button','opt',x);b.type='button';b.addEventListener('click',f);return b};
-const retour=(x,f)=>{const b=el('button','retour',x);b.type='button';b.addEventListener('click',f);return b};
-const etape1=focus=>montrer([el('p','pas','Question 1 sur 2'),el('h3','','Quel est votre profil ?'),...PROFILS.map(([v,x])=>choix(x,()=>{profil=v;etape2()}))],focus);
-const etape2=()=>montrer([el('p','pas','Question 2 sur 2'),el('h3','','De quoi avez-vous besoin ?'),
- ...BESOINS.filter(b=>b[0]!=='360'||['Entreprises','Dirigeants'].includes(profil)).map(b=>choix(b[1],()=>resultat(b))),retour('Revenir à la question 1',()=>etape1(true))],true);
-const resultat=([offre,,texte])=>{
- const r=el('div','row',''),a=el('a','btn',offre?'Demander un devis':'Nous écrire'),c=el('a','btn o','Réserver un échange gratuit');
- a.href='#contact';a.addEventListener('click',()=>remplir(profil,offre?demande(offre):'Je souhaite un premier échange pour préciser mon besoin.'));
- c.href='https://calendly.com/tarikbelatta/30min';c.rel='noopener';offre?r.append(a,c):r.append(c,a);
- montrer([el('p','pas','Notre orientation'),el('h3','',offre?'NOAMIS '+offre:'Un premier échange gratuit'),el('p','',texte),el('p','note','Cette orientation est indicative. Elle ne remplace pas un diagnostic.'),r,retour('Recommencer',()=>etape1(true))],true)};
-etape1(false);
-}
-</script>
+<script src="/noamis.js"></script>
 </body>
 </html>

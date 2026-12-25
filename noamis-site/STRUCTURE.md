@@ -1,36 +1,31 @@
 # noamis.fr : nouvelle structure
 
-`index.html` est la nouvelle page d'accueil. Elle utilise les images déjà en ligne
-(`/assets`, `/parcours-images`) et renvoie vers les pages existantes.
+25 pages, un seul menu, un seul style (`noamis.css`) et un seul script (`noamis.js`).
+Les images et les PDF restent ceux déjà en ligne (`/assets`, `/parcours-images`, `/ressources/*.pdf`) :
+ne pas les supprimer lors de la mise en ligne.
 
-## Menu
+## Pages
 
-| Menu | Pages |
+| Rubrique | Pages |
 | --- | --- |
-| Services | `/diagnostic`, `/dossier-surete`, `/pilotage`, `/accompagnements#noamis-360` |
-| Pour qui | les 4 pages `/solutions/surete-*` |
-| Méthode | `/methode` |
+| Accueil | `/` (pré-diagnostic et contact inclus) |
+| Services | `/diagnostic`, `/dossier-surete`, `/pilotage`, `/accompagnements` (formules, NOAMIS 360, missions ciblées) |
+| Missions ciblées | `/diagnostic-surete-express`, `/plan-surete-sur-mesure`, `/choisir-prestataire-securite`, `/atelier-preparation-crise` |
+| Pour qui | `/solutions/surete-residentielle`, `/solutions/surete-commerces`, `/solutions/surete-entreprises`, `/solutions/surete-personnes-exposees`, `/collectivites-prevention-securite` |
+| Mission liée aux entreprises et dirigeants | `/anticipation-analyse-des-risques` |
 | Ressources | `/ressources/`, `/prevention-cambriolage-home-jacking`, `/faq`, `/recommandations` |
-| À propos | `/a-propos` |
-| Contact | `/#contact` |
+| Cabinet | `/methode`, `/a-propos`, `/reseau` |
+| Légal | `/mentions`, `/politique-confidentialite`, `/cgv` |
 
-Pied de page seulement : `/reseau`, `/mentions`, `/politique-confidentialite`, `/cgv`.
+`/demande-transmise` s'affiche après l'envoi du formulaire et n'est pas référencée.
 
-## Pages en double à fusionner
+## Pages fusionnées
 
-Reprendre d'abord le contenu utile dans la page conservée, puis créer une redirection 301.
+`_redirects` contient les 16 redirections 301. Si l'hébergeur ne lit pas ce fichier,
+la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adresse.
 
-| Page à retirer | Page conservée |
-| --- | --- |
-| `/audit-surete` | `/diagnostic` |
-| `/conseil`, `/amoa`, `/selection-prestataires`, `/pilotage-projet`, `/solutions-securite`, `/livrables` | `/dossier-surete` |
-| `/assistance` | `/accompagnements` |
-| `/commerces` | `/solutions/surete-commerces` |
-| `/entreprises`, `/anticipation-analyse-des-risques`, `/gestion-crise` | `/solutions/surete-entreprises` |
-| `/diagnostic-surete-maison` | `/solutions/surete-residentielle` |
-| `/profils`, `/professionnels`, `/expertises`, `/contact` | `/` |
+## Mise en ligne
 
-`/collectivites-prevention-securite` n'est dans aucun menu : à ajouter à « Pour qui »
-si les collectivités sont une cible, sinon à retirer.
-
-Après la fusion, retirer ces adresses de `sitemap.xml`.
+1. Garder une copie du site actuel.
+2. Remplacer les fichiers HTML par ceux de ce dossier et ajouter `noamis.css`, `noamis.js`, `_redirects` et `sitemap.xml`.
+3. Vérifier que `/diagnostic` s'ouvre sans `.html`, puis envoyer une demande de test avec le formulaire.

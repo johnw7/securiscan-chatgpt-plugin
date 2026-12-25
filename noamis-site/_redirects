@@ -1,0 +1,16 @@
+/audit-surete /diagnostic 301
+/conseil /dossier-surete 301
+/amoa /dossier-surete 301
+/selection-prestataires /dossier-surete 301
+/pilotage-projet /dossier-surete 301
+/solutions-securite /dossier-surete 301
+/livrables /accompagnements#documents 301
+/assistance /accompagnements#noamis-360 301
+/commerces /solutions/surete-commerces 301
+/entreprises /solutions/surete-entreprises 301
+/professionnels /#pour-qui 301
+/profils /#pour-qui 301
+/expertises /#services 301
+/contact /#contact 301
+/gestion-crise /atelier-preparation-crise 301
+/diagnostic-surete-maison /solutions/surete-residentielle 301
