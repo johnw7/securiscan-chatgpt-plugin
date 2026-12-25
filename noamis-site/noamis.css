@@ -251,6 +251,12 @@ blockquote footer{margin-top:18px;color:var(--gris);font-size:15px;line-height:1
 .prix b{font-size:44px;font-weight:500;letter-spacing:-.025em;line-height:1.15;color:var(--noir)}
 .abo .prix{display:flex;align-items:baseline;gap:10px;font-size:17px}.abo .prix b{color:#fff}
 .cont .sous{margin-top:14px;color:#d9d6cf;font-size:18px}
+.tarifs{margin:28px 0 24px;max-width:900px}.in .tarifs table{background:none;border:0;width:100%;border-collapse:collapse}
+.tarifs th,.tarifs td{padding:18px 16px 18px 0;border:0;border-bottom:1px solid var(--trait);text-align:left;font-size:17px;background:none;color:inherit;vertical-align:baseline}
+.tarifs thead th{font-size:15px;font-weight:500;color:var(--gris);border-bottom-color:var(--noir)}
+.tarifs tbody th{font-weight:600}.tarifs td{color:var(--gris)}.tarifs td:last-child{white-space:nowrap}.tarifs b{font-size:24px;font-weight:500;color:var(--noir)}
+.cit{max-width:900px;margin-bottom:24px;font-size:clamp(22px,2.4vw,30px);line-height:1.38;letter-spacing:-.01em}
+.autres{margin-top:56px}.ph .row{margin-top:30px}
 .barre{display:none}
 
 @media(max-width:1020px){
@@ -270,5 +276,17 @@ blockquote footer{margin-top:18px;color:var(--gris);font-size:15px;line-height:1
  .prof{gap:32px}.prof a,.prof a:nth-child(-n+2){grid-column:1/-1}.prof img,.prof a:nth-child(-n+2) img{aspect-ratio:3/2}
  .serv .btn{align-self:stretch}.meth li{grid-template-columns:48px 1fr}.doc{padding:32px 20px}
  .cab p,.abo p{font-size:18px}.ph .chapo{font-size:18px}
+}
+/* Mobile : pages plus courtes */
+@media(max-width:600px){
+ section{padding:48px 0}
+ .prof{gap:0}.prof a,.prof a:nth-child(-n+2){display:grid;grid-template-columns:112px 1fr;column-gap:16px;align-content:center;padding:14px 0;border-top:1px solid var(--trait)}
+ .prof img,.prof a:nth-child(-n+2) img{grid-row:span 2;height:112px;aspect-ratio:1}
+ .prof h3{align-self:end;margin:0;font-size:21px}.prof p{margin-top:2px;font-size:15px;line-height:1.4}
+ .abo img,.doc img{display:none}.pour>img{aspect-ratio:16/9}.cab{gap:28px}.cab img{aspect-ratio:1}
+ .meth li{padding:16px 0}.doc{padding:26px 20px}.pq div{padding:14px 0}
+ .in .grille>*,.in section:nth-of-type(even) .grille>*{padding:16px 0 4px;background:none}
+ .tarifs thead{display:none}.tarifs tr{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 0;border-bottom:1px solid var(--trait)}
+ .tarifs th,.tarifs td{padding:0;border:0}.tarifs td:nth-child(2){grid-row:2;grid-column:1/-1;font-size:16px}
 }
 @media print{.barre,header,.ancres,.pied,.cta,.ph,.in section:not(#checklist),.imp{display:none!important}.in #checklist{background:none}}
