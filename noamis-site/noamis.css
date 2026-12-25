@@ -167,7 +167,7 @@ th,td{padding:14px 16px;border:1px solid var(--trait);text-align:left}thead th{b
 .check{padding:0;list-style:none;margin:24px 0}.check li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--trait)}
 .check input{flex:none;width:24px;height:24px;min-height:24px;margin:2px 0 0;accent-color:var(--bronze)}.check label{font-weight:400;font-size:16px}.check b{display:block}
 .pdf{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:8px 0 0;padding:0;list-style:none}.pdf li{border-top:1px solid var(--trait)}.pdf a{display:block;padding:14px 0}
-.in section.cta{background:linear-gradient(90deg,#0b0b0b 20%,rgba(11,11,11,.72)),url('/images/immeubles.webp') center/cover;color:#fff}.cta p{color:#d8d3c9;max-width:640px}.in .cta a.btn.o{color:#fff}
+.in section.cta{background:linear-gradient(90deg,#0b0b0b 20%,rgba(11,11,11,.72)),url('/images/tours-nuit.webp') center/cover;color:#fff}.cta p{color:#d8d3c9;max-width:640px}.in .cta a.btn.o{color:#fff}
 .nu{color:var(--gris)}
 @media(max-width:1020px){.grille{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.in section{padding:48px 0}.grille,.grille.g2,.points,.pdf,.faits3{grid-template-columns:1fr;gap:0}.grille,.grille.g2,.faits3{gap:14px}th,td{padding:10px 5px;font-size:13px}.tab th:first-child{overflow-wrap:anywhere;hyphens:auto}}
@@ -175,7 +175,7 @@ th,td{padding:14px 16px;border:1px solid var(--trait);text-align:left}thead th{b
 img[src*="camera-facade"]{object-position:92% 50%}
 
 /* Accueil */
-.hero{position:relative;display:flex;align-items:flex-end;min-height:min(780px,calc(100vh - 124px));background:linear-gradient(90deg,rgba(9,9,9,.88) 0%,rgba(9,9,9,.66) 38%,rgba(9,9,9,0) 72%),linear-gradient(0deg,rgba(9,9,9,.5),transparent 34%),url('/images/salle-de-reunion.webp') 60% center/cover;color:#fff;padding:110px 0 64px}
+.hero{position:relative;display:flex;align-items:flex-end;min-height:min(780px,calc(100vh - 124px));background:linear-gradient(90deg,rgba(9,9,9,.88) 0%,rgba(9,9,9,.66) 38%,rgba(9,9,9,0) 72%),linear-gradient(0deg,rgba(9,9,9,.5),transparent 34%),url('/images/demeure-crepuscule.webp') 60% center/cover;color:#fff;padding:110px 0 64px}
 .hero h1{max-width:820px}
 .hero p{max-width:600px;margin-top:26px;font-size:21px;line-height:1.5;color:#e8e6e1}
 .hero .row{margin-top:36px}
@@ -254,7 +254,7 @@ blockquote footer{margin-top:18px;color:var(--gris);font-size:15px;line-height:1
  .ph.seul .w{padding:44px 0 52px}.ph img[src*="costume"]{aspect-ratio:1}
 }
 @media(max-width:600px){
- .hero{min-height:0;padding:150px 0 36px;background:linear-gradient(0deg,rgba(9,9,9,.94) 30%,rgba(9,9,9,.5) 72%,rgba(9,9,9,.2)),url('/images/salle-de-reunion.webp') 66% top/auto 100%}
+ .hero{min-height:0;padding:285px 0 36px;background:linear-gradient(180deg,rgba(9,9,9,.05) 0,rgba(9,9,9,.1) 170px,#090909 325px),url('/images/demeure-crepuscule.webp') 74% top/auto 330px no-repeat #090909}
  .hero p{font-size:18px}.hero .faits{grid-template-columns:1fr;gap:0;margin-top:36px}.hero .faits li{padding:11px 0}
  .prof{gap:32px}.prof a,.prof a:nth-child(-n+2){grid-column:1/-1}.prof img,.prof a:nth-child(-n+2) img{aspect-ratio:3/2}
  .serv .btn{align-self:stretch}.meth li{grid-template-columns:48px 1fr}.doc{padding:32px 20px}
