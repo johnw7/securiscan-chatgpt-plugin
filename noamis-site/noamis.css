@@ -168,7 +168,7 @@ th,td{padding:14px 16px;border:1px solid var(--trait);text-align:left}thead th{b
 .check{padding:0;list-style:none;margin:24px 0}.check li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--trait)}
 .check input{flex:none;width:24px;height:24px;min-height:24px;margin:2px 0 0;accent-color:var(--bronze)}.check label{font-weight:400;font-size:16px}.check b{display:block}
 .pdf{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:8px 0 0;padding:0;list-style:none}.pdf li{border-top:1px solid var(--trait)}.pdf a{display:block;padding:14px 0}
-.in section.cta{background:linear-gradient(90deg,#0b0b0b 20%,rgba(11,11,11,.72)),url('/images/tours-nuit.webp') center/cover;color:#fff}.cta p{color:#d8d3c9;max-width:640px}.in .cta a.btn.o{color:#fff}
+.in section.cta{background:linear-gradient(90deg,#0b0b0b 20%,rgba(11,11,11,.72)),url('/images/immeubles-accueil.webp') center/cover;color:#fff}.cta p{color:#d8d3c9;max-width:640px}.in .cta a.btn.o{color:#fff}
 .nu{color:var(--gris)}
 @media(max-width:1020px){.grille{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.in section{padding:48px 0}.grille,.grille.g2,.points,.pdf,.faits3{grid-template-columns:1fr;gap:0}.grille,.grille.g2,.faits3{gap:14px}th,td{padding:10px 5px;font-size:13px}.tab th:first-child{overflow-wrap:anywhere;hyphens:auto}}

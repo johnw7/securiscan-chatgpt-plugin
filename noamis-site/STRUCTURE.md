@@ -37,7 +37,7 @@ la page HTML du même nom renvoie quand même le visiteur vers la nouvelle adres
 - Elles illustrent les sujets : elles ne montrent ni les locaux, ni l'équipe, ni les clients de NOAMIS.
 - `documents/noamis-exemple-fictif-rapport-commerce.pdf` : exemple de rapport, entièrement inventé, proposé sur `/diagnostic` et `/solutions/surete-commerces`.
 - À la mise en ligne, envoyer aussi `images/`, `fonts/` et `documents/`, et garder les dossiers `assets/`, `parcours-images/` et les PDF du site actuel.
-- Univers haut de gamme : demeures, joaillerie, aviation d'affaires, boiseries. Aucune marque lisible. Retouches mineures : immatriculation du jet effacée, barbecue assombri sur une photo de demeure. Accueil : immeubles d'affaires (`immeubles-accueil.webp`), deux enseignes de banque effacées.
+- Univers haut de gamme : demeures, joaillerie, aviation d'affaires, boiseries. Aucune marque lisible. Retouches mineures : immatriculation du jet effacée, barbecue assombri sur une photo de demeure. Accueil : immeubles d'affaires (`immeubles-accueil.webp`), deux enseignes de banque effacées. Entreprises : La Défense (`la-defense.webp`), deux noms d'entreprises effacés. Carte Commerces : `tailleur.webp`.
 
 ## Prix de départ (validés par NOAMIS le 25 décembre 2026)
 
