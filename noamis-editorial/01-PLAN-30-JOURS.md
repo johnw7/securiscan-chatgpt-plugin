@@ -78,3 +78,6 @@ Lecture de la portée, des enregistrements, partages, commentaires, visites de p
 **Inchangés** : les 4 vidéos « 1 conseil en 20 secondes » du 11/02, 18/02, 25/02 et 04/03.
 
 **À faire ensuite** : rédiger les posts LinkedIn du 18 au 29/01 (sujets déjà fixés ci-dessus). Instagram reste à publier à la main.
+
+## Mise à jour du 30/12/2026 (suite) — six posts supplémentaires programmés
+18/01 (13109298), 20/01 (13109299), 22/01 (13109300), 25/01 (13109301), 27/01 (13109302), 29/01 (13109303), tous à 08:00 heure de Paris, texte seul. Textes : `03-CONTENUS-LINKEDIN-18-29-JANVIER.md`. Au total 13 posts LinkedIn programmés du 31/12 au 29/01.
