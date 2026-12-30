@@ -37,3 +37,6 @@ Autres éléments du site utilisables : pré-diagnostic gratuit (30 minutes, que
 - Aucune publication ne cite « Essentiel / Projet / Sérénité / 360 » ni les « … Protect » : seuls les intitulés du site sont utilisés.
 - Aucun prix dans les contenus de pédagogie. Prix du site cités uniquement dans les rares publications d'offre (5 %), et seulement après validation.
 - « NOAMIS 360 » n'est mis en avant dans aucun contenu tant que l'offre n'existe pas sur le site : je ne présente pas publiquement une prestation que le site ne décrit pas.
+
+## Décision de Tarik (30/12/2026)
+Les intitulés du site font foi : Faire le point, Préparer et choisir, Être suivi jusqu'au bout, Second avis, offre confidentielle. « Essentiel / Projet / Sérénité / 360 » et les « … Protect » ne sont pas utilisés dans les publications.
