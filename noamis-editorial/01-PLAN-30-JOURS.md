@@ -81,3 +81,8 @@ Lecture de la portée, des enregistrements, partages, commentaires, visites de p
 
 ## Mise à jour du 30/12/2026 (suite) — six posts supplémentaires programmés
 18/01 (13109298), 20/01 (13109299), 22/01 (13109300), 25/01 (13109301), 27/01 (13109302), 29/01 (13109303), tous à 08:00 heure de Paris, texte seul. Textes : `03-CONTENUS-LINKEDIN-18-29-JANVIER.md`. Au total 13 posts LinkedIn programmés du 31/12 au 29/01.
+
+## Mise à jour du 30/12/2026 — semaine du 4 au 10 janvier à trois posts par jour (demande de Tarik)
+18 posts supplémentaires, texte seul, thèmes tous différents, cibles variées (particuliers, commerces, entreprises, dirigeants). Créneaux : 08:00, 12:30 et 18:00 en semaine ; 09:30, 12:30 et 18:00 le week-end. Chaque jour est complété par les posts déjà programmés à 08:00 (04/01, 06/01, 08/01).
+Identifiants Typefully : N01 13109778 (04/01 12:30), N02 13109779 (04/01 18:00), N03 13109780 (05/01 08:00), N04 13109781 (05/01 12:30), N05 13109782 (05/01 18:00), N06 13109784 (06/01 12:30), N07 13109807 (06/01 18:00), N08 13109808 (07/01 08:00), N09 13109809 (07/01 12:30), N10 13109810 (07/01 18:00), N11 13109811 (08/01 12:30), N12 13109812 (08/01 18:00), N13 13109814 (09/01 09:30), N14 13109815 (09/01 12:30), N15 13109816 (09/01 18:00), N16 13109817 (10/01 09:30), N17 13109818 (10/01 12:30), N18 13109819 (10/01 18:00).
+Trois sont des mises en situation fictives, signalées comme telles (04/01 18:00, 05/01 18:00, 08/01 18:00). Un seul post d'offre directe : 07/01 18:00 (« Préparer et choisir »).
