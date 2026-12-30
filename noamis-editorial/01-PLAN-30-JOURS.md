@@ -68,3 +68,13 @@ Lecture de la portée, des enregistrements, partages, commentaires, visites de p
 3. Fournir un vrai retour d'expérience anonymisé pour le 29/01 (rien n'est inventé).
 4. Autoriser (ou non) le réaménagement des 53 posts programmés.
 5. Visuels et voix générés par IA : indiquer lesquels doivent porter la mention IA de la plateforme.
+
+## Mise à jour du 30/12/2026 — programmation dans Typefully (à la demande de Tarik : « change les prochains posts avec la nouvelle stratégie »)
+
+**Programmés (7, texte seul, 08:00 heure de Paris)** : 31/12 (13108370), 04/01 (13108386), 06/01 (13108388), 08/01 (13108389), 11/01 (13108390), 13/01 (13108391), 15/01 (13108392). Textes identiques à `02-CONTENUS-S0-S2.md`. Aucune publication immédiate.
+
+**Retirés de la programmation (49)** : toute la série « L4-000 à L4-048 » (02/01 au 18/01). Rien n'est supprimé : ils sont repassés en brouillon (texte et visuel intacts) et peuvent être reprogrammés.
+
+**Inchangés** : les 4 vidéos « 1 conseil en 20 secondes » du 11/02, 18/02, 25/02 et 04/03.
+
+**À faire ensuite** : rédiger les posts LinkedIn du 18 au 29/01 (sujets déjà fixés ci-dessus). Instagram reste à publier à la main.
